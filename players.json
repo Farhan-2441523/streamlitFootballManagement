@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "Lionel Messi",
+        "position": "Forward",
+        "jersey": 10,
+        "club": "Inter Miami"
+    },
+    {
+        "id": 2,
+        "name": "Cristiano Ronaldo",
+        "position": "Forward",
+        "jersey": 7,
+        "club": "Al Nassr"
+    },
+    {
+        "id": 3,
+        "name": "Kevin De Bruyne",
+        "position": "Midfielder",
+        "jersey": 17,
+        "club": "Manchester City"
+    },
+    {
+        "id": 4,
+        "name": "Virgil van Dijk",
+        "position": "Defender",
+        "jersey": 4,
+        "club": "Liverpool"
+    },
+    {
+        "id": 5,
+        "name": "Erling Haaland",
+        "position": "Forward",
+        "jersey": 9,
+        "club": "Manchester City"
+    }
+]
